@@ -1,4 +1,4 @@
-# CITADEL v2.0.1
+# CITADEL v2.0.2
 
 CITADEL is a local-first browser-based Threat Modeling Instrument for engineering teams. It connects architecture, data flows, trust boundaries, assets, interfaces, threats, mitigations, requirements, verification, evidence, review, baselines, and approvals into one traceable engineering model.
 
@@ -53,9 +53,14 @@ CITADEL assists systematic threat modeling. It does not fabricate vulnerabilitie
 Use JSON for model interchange. Use the complete CITADEL ZIP package when evidence file bytes, baselines, histories, reports, public verification metadata, and manifest hashes need to travel together.
 
 
-## v2.0.1 startup recovery fix
+## v2.0.2 startup recovery fix
 
 - Hardened preference parsing so malformed/legacy UI preferences cannot abort initialization.
 - Added automatic one-time UI preference recovery while preserving project data.
 - Added visible startup diagnostics instead of a blank workspace if initialization still fails.
 - Hardened reduced-motion preference detection against malformed stored JSON.
+
+
+## v2.0.2 startup parser fix
+
+Renamed the specialized-workspace global helper previously called `top()` to `specializedWorkspaceHeader()`. `top` is a browser-reserved window global (`window.top`), and the old declaration could stop the entire script from parsing with `Identifier 'top' has already been declared`. No project data migration is required.

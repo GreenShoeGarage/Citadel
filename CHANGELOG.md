@@ -1,6 +1,12 @@
 # Changelog
 
-## v2.0.1 — 2026-08-09
+## v2.0.2 — 2026-08-09
+
+- Fixed fatal browser parse error: `Identifier 'top' has already been declared`.
+- Renamed the global specialized-workspace helper `top()` to `specializedWorkspaceHeader()`.
+- No project data/schema changes.
+
+## v2.0.2 — 2026-08-09
 
 - Fixed a startup path that could leave only the static shell visible with a blank navigation/workspace.
 - Added safe UI-preference parsing and self-healing preference reset on render failure.
